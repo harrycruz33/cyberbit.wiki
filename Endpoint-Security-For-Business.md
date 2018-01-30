@@ -1,0 +1,2 @@
+
+Make the most out of smart approaches like [endpoint security for business](https://www.cyberbit.com/top-5-open-source-incident-response-automation-tools/) to bring a new energy in your working criteria that can offer you more than you ever expected. To make the most out of it, talk to our experts today who are more than happy to help you with the right solutions and make it easier for you. 
